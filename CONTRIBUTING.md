@@ -5,6 +5,8 @@ touch exactly one file plus a registry entry.
 
 ## Dev setup
 
+Requires Node.js 22.22.2+ (CI uses 22). The `node-gyp@13.2.0` override used for the tar 8 security fix does not support Node 20.
+
 ```bash
 npm install
 cp .env.example .env   # optional: dev keys; users normally use the keychain
